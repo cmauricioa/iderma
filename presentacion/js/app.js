@@ -41,6 +41,7 @@
     else { const d = Math.abs(dx) > Math.abs(dy) ? dx : dy; if (Math.abs(d) > 50) go(cur + (d < 0 ? 1 : -1)); } }, { passive: true });
   $('#prev').onclick = () => go(cur - 1); $('#next').onclick = () => go(cur + 1);
   segs.forEach((s, i) => s.onclick = () => go(i));
+  $$('[data-next]').forEach(b => b.onclick = () => go(cur + 1));
   addEventListener('mousemove', e => { if (mobile) return; const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
     $$('.orb').forEach((o, i) => o.style.transform = `translate(${x * (i + 1) * -30}px,${y * (i + 1) * -30}px)`); });
   const start = () => { if (ready) return; scale(); fitAll(); body.classList.add('ready'); ready = true; go(0); };
