@@ -10,6 +10,12 @@
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	  <filter id="to-navy" color-interpolation-filters="sRGB">
+		<feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0.149   0 0 0 0 0.294   0 0 0 1 0"/>
+	  </filter>
+	</svg>
+  
     <div class="bg">
       <span class="orb o1"></span>
       <span class="orb o2"></span>
@@ -18,16 +24,19 @@
     <div class="hero-bg"></div>
     <div id="stage">
       <header class="top">
-        <img src="assets/img/isotype-full-color.png" alt="Iderma Capilar">
-        <!-- <span class="brand">DIRECCIÓN DE MARCA · DOCUMENTO INTERNO</span> -->
+        
+		<div class="top-logo">
+		  <img class="iso-gold" src="assets/img/isotype-full-color.png" alt="Iderma Capilar">
+		  <img class="iso-navy" src="assets/img/isotype-full-color.png" alt="" aria-hidden="true">
+		</div>
       </header>
       <main id="slides">
         <section class="slide" data-area="intro" data-theme="dark">
           <div class="ibox c">
             <!-- <img class="iso-big reveal" src="assets/img/isotype-full-color.png" alt="Isotipo Iderma Capilar"> -->
-            <h1 class="i-title reveal">VOX FUTURA</h1>
-			<h1 class="i-title reveal">Dirección de marca</h1>
-            <div class="i-line reveal"></div>
+            <h1 class="i-h1 reveal">VOX FUTURA</h1>
+			<h2 class="i-h2 reveal">Dirección de marca</h2>
+			<div class="i-line reveal"></div>
           </div>
         </section>
         <section class="slide" data-area="intro" data-theme="dark">
