@@ -33,7 +33,7 @@ body.ready #stage{opacity:1}
 .hero{flex:0 0 31%;padding-right:14px;position:relative}
 
 .kick{font-family:"Roboto Condensed";font-weight:600;letter-spacing:.42em;font-size:.8em;color:var(--gold)}
-.hero h1{font-weight:600;font-size:3.1em;line-height:1.02;letter-spacing:.05em;margin:.4em 0 .3em;text-transform:uppercase;background:linear-gradient(100deg,var(--navy) 10%,var(--blue) 55%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-weight:600;font-size:4.1em;line-height:1.02;letter-spacing:.05em;margin:.4em 0 .3em;text-transform:uppercase;background:linear-gradient(100deg,var(--navy) 10%,var(--blue) 55%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{font-weight:400;font-size:1.2em;letter-spacing:.02em;color:var(--navy)}
 .rule{height:2px;width:70%;margin:1.5em 0 1.2em;background:linear-gradient(90deg,var(--gold),rgba(169,136,77,0))}
 .hero p{margin-top:.6em;line-height:1.65;font-weight:400}
