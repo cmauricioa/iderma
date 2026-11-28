@@ -206,7 +206,7 @@ html,body{height:100%;min-height:-webkit-fill-available}
    Edita aquí: el primer color es el inicio (azul) y el segundo el final (celeste).
    100deg es la dirección del degradado. */
 :root{
-  --titulo-degradado: linear-gradient(3deg, #376da8 0%, #cfeaff 100%);
+  --titulo-degradado: linear-gradient(0deg, #376da8 0%, #cfeaff 100%);
 }
 
 /* Título de la portada */
