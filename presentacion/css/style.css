@@ -1,4 +1,4 @@
-:root{--navy:#00264B;--blue:#1d6fd1;--sky:#8cc4ff;--gold:#A9884D;--gold-l:#e6cf9c;--champ:#EFE3CE;--ink:#00264B;--txt:#40536b;--ease:cubic-bezier(.16,1,.3,1)}
+:root{--navy:#274669;--blue:#1d6fd1;--sky:#8cc4ff;--gold:#A9884D;--gold-l:#e6cf9c;--champ:#EFE3CE;--ink:#00264B;--txt:#40536b;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;background:#fff;color:var(--txt);font-family:Outfit,sans-serif}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -15,7 +15,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 body.ready #stage{opacity:1}
 .top{position:absolute;top:0;left:0;right:0;height:96px;padding:0 72px;display:flex;align-items:center;justify-content:space-between;z-index:5}
 
-.top::after{content:"";position:absolute;left:72px;right:72px;bottom:0;height:1px;background:linear-gradient(90deg,var(--gold),rgba(169,136,77,0))}
+.top::after{content:"";position:absolute;left:72px;right:72px;bottom:0;height:1px;background:linear-gradient(90deg,rgba(255,250,215,0),#fffcd7,rgba(245,245,195,0))}
 .brand,.chip,#count{font-family:"Roboto Condensed",sans-serif;font-weight:500;letter-spacing:.28em;font-size:15px;color:var(--gold)}
 /* diapositivas (transición intacta) */
 #slides{position:absolute;inset:0}
@@ -206,7 +206,7 @@ html,body{height:100%;min-height:-webkit-fill-available}
    Edita aquí: el primer color es el inicio (azul) y el segundo el final (celeste).
    100deg es la dirección del degradado. */
 :root{
-  --titulo-degradado: linear-gradient(100deg, #2f86e6 0%, #cfeaff 100%);
+  --titulo-degradado: linear-gradient(3deg, #376da8 0%, #cfeaff 100%);
 }
 
 /* Título de la portada */
@@ -233,3 +233,4 @@ body.mobile .i-h2{font-size:1em;letter-spacing:.22em}
 body.dark .top .top-logo .iso-navy{opacity:1}
 body.dark .top .top-logo .iso-gold{opacity:0}
 body.mobile .top .top-logo,body.mobile .top .top-logo img{height:34px}
+
